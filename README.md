@@ -1,0 +1,1 @@
+# kurutojapan1818.github.io
